@@ -1,0 +1,24 @@
+{
+  "schema": "firmgen.build/1",
+  "source_fingerprint": "c9de6e0a99d9a4b1a42106ee3eb0dad1afd59927f76d06c1c357adf9a18f65f0",
+  "image": "build/onboard_led_blink.elf",
+  "image_sha256": "073e01868c0781565f363d6e8ba437744a4320360a6ac0ae30ca731a31a53b62",
+  "platform": "espidf",
+  "configuration": "C:\\Espressif\\frameworks\\esp-idf-v5.5.7",
+  "compile_database_sha256": "dc5ed4ff4e0e4d99a6cbe47d4cc80e49d8e0487b8aa762171d0f831ea42b52b6",
+  "metadata_hashes": {
+    "build/CMakeCache.txt": "8a8e9f7fc2d39f8f80ed8fa608e8767276ee2c43aff8fe822cef6f5cad1a79c6",
+    "build/CMakeFiles/3.30.2/CMakeCCompiler.cmake": "566312a87207e77e2210536b648104f0bbf8f930d4fb7760bc7a7d0c086121a4",
+    "build/bootloader/bootloader.bin": "812cd967fee6c47ac2dbbd719ab560a9ef38171cc1ec72001e85e421ba125cd9",
+    "build/compile_commands.json": "dc5ed4ff4e0e4d99a6cbe47d4cc80e49d8e0487b8aa762171d0f831ea42b52b6",
+    "build/flasher_args.json": "011015590abfc54b7cd8449c13a21e8c395f3f24f577a5ebead3faac628d2050",
+    "build/onboard_led_blink.bin": "96ec1276214d6686e97fe3571a328338d364523cee44b281fe4de1abd7c9c649",
+    "build/partition_table/partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "build/project_description.json": "390b86e8c053f5ed2bd44fafc8d4d9fc635d3dd841d1963e76aa416dfc43138c"
+  },
+  "compiler_facts": [
+    "set(CMAKE_C_COMPILER \"C:/Espressif/tools/xtensa-esp-elf/esp-14.4.0_20261030/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc.exe\")",
+    "set(CMAKE_C_COMPILER_ID \"GNU\")",
+    "set(CMAKE_C_COMPILER_VERSION \"14.4.0\")"
+  ]
+}
