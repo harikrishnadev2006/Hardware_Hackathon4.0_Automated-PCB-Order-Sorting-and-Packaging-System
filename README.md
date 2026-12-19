@@ -73,6 +73,16 @@ LDR 2 was meant to go on J8 (GPIO 14). That did not work either, so its signal i
 - [CAD - laser cut files](cad/laser_cut)
 - [CAD - 3D print files](cad/3d_print)
 - [Firmware](firmware)
+- [FirmGen chat and screenshots](firmgen)
+
+## FirmGen
+We used FirmGen for the first tests on the board, the LED blink and the servo.
+
+LED blink task list:
+
+![LED blink task list](firmgen/led_blink_tasklist.png)
+
+Servo chat export: [servo_chat.html](firmgen/servo_chat.html)
 
 ## Limitations
 - Only checks length, so two orders with same size boards can't be told apart.
